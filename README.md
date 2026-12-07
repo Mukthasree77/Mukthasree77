@@ -12,7 +12,7 @@ I have experience working with production data processing, batch workflows, SQL-
 - **Programming:** Python, SQL
 - **Big Data:** Apache Spark, PySpark
 - **Cloud:** Microsoft Azure
-- **Azure Services:** Azure Data Factory, Azure Databricks, ADLS Gen2, Azure Synapse Analytics
+- **Azure Services:** Azure Data Factory, Azure Databricks, ADLS Gen2, Azure Synapse Analytics, Azure Devops
 - **Data Engineering:** ETL/ELT, Batch Processing, Incremental Loading, Data Transformation
 - **Data Architecture:** Medallion Architecture, Delta Lake, Data Warehousing
 - **Tools:** Git, GitHub, Jupyter Notebook
