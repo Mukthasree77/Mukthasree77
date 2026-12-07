@@ -18,11 +18,5 @@ I have experience working with production data processing, batch workflows, SQL-
 - **Tools:** Git, GitHub, Jupyter Notebook
 
 ### Connect With Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mukthasree777/) [![Leetcode](https://img.shields.io/badge/Leetcode-%23808080.svg?logo=Leetcode&logoColor=yellow)](https://leetcode.com/u/Muktha_Sree/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mukthasreede@gmail.com)
 
-[![LinkedIn](https://shields.io)](https://linkedin.com/in/mukthasree777)
-[![LeetCode](https://shields.io)](https://leetcode.com/u/Muktha_Sree/)
-[![Gmail](https://shields.io)](mailto:mukthasreede@gmail.com)
-<!---
-Mukthasree77/Mukthasree77 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
