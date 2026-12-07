@@ -19,9 +19,9 @@ I have experience working with production data processing, batch workflows, SQL-
 
 ### Connect With Me
 
--[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/mukthasree777)
-- LeetCode: https://leetcode.com/u/Muktha_Sree/
-- Email: mukthasreede@gmail.com
+[![LinkedIn](https://shields.io)](https://linkedin.com/in/mukthasree777)
+[![LeetCode](https://shields.io)](https://leetcode.com/u/Muktha_Sree/)
+[![Gmail](https://shields.io)](mailto:mukthasreede@gmail.com)
 <!---
 Mukthasree77/Mukthasree77 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
